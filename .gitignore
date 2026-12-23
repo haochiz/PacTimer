@@ -1,0 +1,15 @@
+# Build outputs
+bin/
+*.prg
+*.iq
+
+# Private signing keys (never commit)
+developer_key
+developer_key.*
+*.der
+*.pem
+
+# Dependencies & OS clutter
+node_modules/
+.DS_Store
+Thumbs.db

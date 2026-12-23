@@ -1,0 +1,24 @@
+{
+  "complications" : [ {
+    "ciqId" : {
+      "id" : 0,
+      "devicePartNumber" : "006-B4024-00"
+    },
+    "icon" : "886ee848.png",
+    "title" : "PacTimerLong",
+    "defaultLayoutId" : 0,
+    "layouts" : [ {
+      "id" : 0,
+      "iconContent" : "886ee848.svg",
+      "iconPosition" : "left",
+      "textDefault" : "PacTimerShort",
+      "textPosition" : "right"
+    } ]
+  } ],
+  "strings" : {
+    "default" : {
+      "PacTimerLong" : "PacTimer",
+      "PacTimerShort" : "TIMER"
+    }
+  }
+}

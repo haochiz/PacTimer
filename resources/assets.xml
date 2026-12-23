@@ -1,0 +1,7 @@
+<resources>
+    <string id="AppName">PacTimer</string>
+    <string id="PacTimerLong">PacTimer</string>
+    <string id="PacTimerShort">TIMER</string>
+    <bitmap id="Icon" filename="icon.png"/>
+    <bitmap id="CherryIcon" filename="cherry_icon.svg"/>
+</resources>
